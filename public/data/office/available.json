@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "generatorVersion": 2,
   "source": {
-    "commit": "7e184f1f926a7939004909e7caad890e08d9c33d"
+    "commit": "da4a069305d15ee41e6550f595c5cdefff2d09e7"
   },
-  "start": "2026-12-16",
-  "end": "2027-03-22",
+  "start": "2026-12-17",
+  "end": "2027-03-23",
   "versions": [
     "1954",
     "1960",
